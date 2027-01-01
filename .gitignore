@@ -1,0 +1,4 @@
+# keep it clean
+*.log
+*.tmp
+.DS_Store
